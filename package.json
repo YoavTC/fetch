@@ -1,6 +1,6 @@
 {
 	"name": "fetch",
-	"version": "1.0.3",
+	"version": "1.0.4",
 	"scripts": {
 		"build": "beet",
 		"recipe": "tsx scripts/patchRecipeOutput.ts && prettier src/data/fetch/recipe --write",
